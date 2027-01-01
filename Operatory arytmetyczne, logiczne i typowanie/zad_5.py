@@ -1,6 +1,7 @@
 def czy_zawiera_liczbe(lista: list, liczba: int) -> bool:
     return liczba in lista
 
+
 liczby = [4, 8, 2, 7, 10]
 
 wynik_1 = czy_zawiera_liczbe(liczby, 8)

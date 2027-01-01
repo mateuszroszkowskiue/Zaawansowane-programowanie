@@ -1,6 +1,7 @@
 import requests
 from typing import Optional
 
+
 class Brewery:
     def __init__(
         self,
@@ -51,6 +52,7 @@ class Brewery:
             f"  Telefon: {self.phone}\n"
             f"  WWW: {self.website_url}"
         )
+
 
 url = "https://api.openbrewerydb.org/v1/breweries?per_page=20"
 response = requests.get(url)

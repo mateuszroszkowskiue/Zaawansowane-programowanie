@@ -2,6 +2,7 @@ import argparse
 import requests
 from typing import Optional
 
+
 class Brewery:
     def __init__(
         self,
@@ -52,6 +53,7 @@ class Brewery:
             f"  Telefon: {self.phone}\n"
             f"  WWW: {self.website_url}"
         )
+
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--city", help="nazwa miasta, np. --city=Berlin")

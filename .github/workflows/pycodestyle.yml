@@ -1,0 +1,21 @@
+name: PEP8
+
+on: push
+
+jobs:
+  pycodestyle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobranie kodu
+        uses: actions/checkout@v7
+
+      - name: Instalacja Pythona
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Instalacja pycodestyle
+        run: pip install pycodestyle
+
+      - name: Sprawdzenie kodu
+        run: pycodestyle .
