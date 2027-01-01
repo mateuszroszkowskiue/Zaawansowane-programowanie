@@ -1,42 +1,5 @@
-class Property:
-    def __init__(self, area, rooms, price, address):
-        self.area = area
-        self.rooms = rooms
-        self.price = price
-        self.address = address
-
-
-class House(Property):
-    def __init__(self, area, rooms, price, adress, plot):
-        super().__init__(area, rooms, price, adress)
-        self.plot = plot
-
-    def __str__(self):
-        return (
-            f"Dom: \n"
-            f"Powierzchnia: {self.area} m^2 \n"
-            f"Liczba pokoi: {self.rooms} \n"
-            f"Cena: {self.price} PLN \n"
-            f"Adres: {self.address} \n"
-            f"Rozmiar działki: {self.plot} m^2"
-        )
-
-
-class Flat(Property):
-    def __init__(self, area, rooms, price, adress, floor):
-        super().__init__(area, rooms, price, adress)
-        self.floor = floor
-
-    def __str__(self):
-        return (
-            f"Mieszkanie: \n"
-            f"Powierzchnia: {self.area} m^2 \n"
-            f"Liczba pokoi: {self.rooms} \n"
-            f"Cena: {self.price} PLN \n"
-            f"Adres: {self.address} \n"
-            f"Piętro: {self.floor}"
-        )
-
+from classes.flat import Flat
+from classes.house import House
 
 # house1 = House(area=100, rooms=5,
 # price=800000, adress="Warszawska 4", plot=300)
