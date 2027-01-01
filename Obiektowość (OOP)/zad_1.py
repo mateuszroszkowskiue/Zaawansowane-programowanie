@@ -8,6 +8,7 @@ class Student:
 
         return average > 50
 
+
 student1 = Student("Mateusz", [60, 80, 90])
 student2 = Student("Damian", [20, 40, 50])
 
