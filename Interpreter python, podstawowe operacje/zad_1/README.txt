@@ -1,0 +1,1 @@
+Wszystkie zadania zostały wykonane w całości, natomiast mimo zalogowania na konto nie mam zapisanego progresu na stronie, tak aby udokumentować to na zrzucie ekranu.
