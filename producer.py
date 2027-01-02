@@ -1,23 +1,12 @@
-import os
-
-from queue_lock import lock, unlock
-
-QUEUE_FILE = "queue.csv"
+from database import connect
 
 
 def add_job():
-    lock()
-
-    job_id = 1
-    if os.path.exists(QUEUE_FILE):
-        with open(QUEUE_FILE, "r") as file:
-            job_id = len(file.readlines()) + 1
-
-    with open(QUEUE_FILE, "a") as file:
-        file.write(f"{job_id},pending\n")
-
-    unlock()
-    print(f"Dodano pracę nr {job_id}")
+    connection = connect()
+    connection.execute("INSERT INTO jobs (status) VALUES ('pending')")
+    connection.commit()
+    connection.close()
+    print("Dodano pracę")
 
 
 add_job()
