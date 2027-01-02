@@ -41,4 +41,3 @@ while True:
         time.sleep(JOB_TIME)
         finish_job(job_id)
         print(f"Zakończono pracę nr {job_id}")
-        
